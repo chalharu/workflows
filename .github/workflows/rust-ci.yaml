@@ -25,12 +25,12 @@ jobs:
       if: ${{ !github.event.inputs.clippy }}
       uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
       with:
-        toolchain: 1.100.1
+        toolchain: 1.101.0
     - name: Install the stable toolchain
       if: ${{ github.event.inputs.clippy }}
       uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
       with:
-        toolchain: 1.100.1
+        toolchain: 1.101.0
         components: clippy
     - name: Build
       run: cargo build --verbose --workspace
